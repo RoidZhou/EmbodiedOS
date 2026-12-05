@@ -1,0 +1,27 @@
+in ur robot
+in ur robot
+in ur robot
+in ur robot
+gripper init
+gripper connected
+connect
+connect
+connect
+connect
+Robot Sever Binding to tcp://127.0.0.1:6001, Robot: <gello.robots.ur.URRobot object at 0x74c0d1ca6260>
+Starting robot server on port 6001
+Camera Sever Binding to tcp://127.0.0.1:5000, Camera: LeRobotRealSenseCamera(device_id=412622271117)
+Traceback (most recent call last):
+  File "/home/lab202/ybzhou/ur5-tactile-servo/launch_nodes.py", line 221, in <module>
+    main(tyro.cli(Args))
+  File "/home/lab202/ybzhou/ur5-tactile-servo/launch_nodes.py", line 217, in main
+    launch_robot_server(args)
+  File "/home/lab202/ybzhou/ur5-tactile-servo/launch_nodes.py", line 134, in launch_robot_server
+    wrist_camera_server = ZMQServerCamera(
+  File "/home/lab202/ybzhou/ur5-tactile-servo/gello/zmq_core/camera_node.py", line 71, in __init__
+    self._socket.bind(addr)
+  File "/home/lab202/anaconda3/envs/tactile_servo/lib/python3.10/site-packages/zmq/sugar/socket.py", line 320, in bind
+    super().bind(addr)
+  File "zmq/backend/cython/_zmq.py", line 1009, in zmq.backend.cython._zmq.Socket.bind
+  File "zmq/backend/cython/_zmq.py", line 190, in zmq.backend.cython._zmq._check_rc
+zmq.error.ZMQError: Address already in use (addr='tcp://127.0.0.1:5000')

@@ -1,0 +1,43 @@
+in ur robot
+in ur robot
+in ur robot
+in ur robot
+gripper init
+gripper connected
+connect
+connect
+connect
+connect
+Robot Sever Binding to tcp://127.0.0.1:6001, Robot: <gello.robots.ur.URRobot object at 0x7ff04a5a2260>
+Starting robot server on port 6001
+Camera Sever Binding to tcp://127.0.0.1:5002, Camera: LeRobotRealSenseCamera(device_id=412622271117)
+Starting wrist camera server on port 5002
+Camera Sever Binding to tcp://127.0.0.1:5001, Camera: LeRobotRealSenseCamera(device_id=335522073597)
+Starting base camera server on port 5001
+[261204 11:24:32] [INFO] [xensesdk] Found Xense devices: {'OG001782': 0, 'OG001783': 12}
+[261204 11:24:32] [INFO] [xensesdk] Loading config from flash for serial_number=OG001783, cam_id=12
+[261204 11:24:32] [INFO] [xensesdk] Loaded libxense_c backend: /home/lab202/anaconda3/envs/tactile_servo/lib/python3.10/site-packages/xensesdk/flash/native/linux_64/libxense_c.so.1.0.0
+[2026-12-04 11:24:34.568] [xense] [info] Read 15 extra parameters
+[2026-12-04 11:24:34.569] [xense] [info] Library cleanup complete
+Saved: /home/lab202/.xensesdk/config/OG001783
+[261204 11:24:34] [WARNING] [xensesdk] Infer session using CPU
+Xense ONNX: 4 sessions, intra_op_threads=6, inter_op_threads=1, spinning=off
+Xense left Xense tactile OG001783 tactile ready: serial=OG001783
+Tactile Server Binding to tcp://127.0.0.1:5100, Tactile: <gello.tactile.xense.AsyncXenseTactileReader object at 0x7ff09afdbb80>
+Starting left Xense tactile ZMQ server on port 5100
+[261204 11:24:35] [INFO] [xensesdk] Found Xense devices: {'OG001782': 0, 'OG001783': 12}
+[261204 11:24:35] [INFO] [xensesdk] Loading config from flash for serial_number=OG001782, cam_id=0
+[261204 11:24:35] [INFO] [xensesdk] Loaded libxense_c backend: /home/lab202/anaconda3/envs/tactile_servo/lib/python3.10/site-packages/xensesdk/flash/native/linux_64/libxense_c.so.1.0.0
+[2026-12-04 11:24:37.030] [xense] [info] Read 15 extra parameters
+[2026-12-04 11:24:37.030] [xense] [info] Library cleanup complete
+Saved: /home/lab202/.xensesdk/config/OG001782
+[261204 11:24:37] [WARNING] [xensesdk] Infer session using CPU
+Xense right Xense tactile OG001782 tactile ready: serial=OG001782
+Tactile Server Binding to tcp://127.0.0.1:5101, Tactile: <gello.tactile.xense.AsyncXenseTactileReader object at 0x7feffef45450>
+Starting right Xense tactile ZMQ server on port 5101
+RTDEControlInterface: Could not receive data from robot...
+RTDEControlInterface Exception: Operation canceled
+Reconnecting...
+RTDEControlInterface: Robot is disconnected, reconnecting...
+RTDEReceiveInterface boost system Exception: (system:125) Operation canceled
+RTDEControlInterface Exception: Timeout connecting to UR dashboard server.

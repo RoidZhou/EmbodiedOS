@@ -1,0 +1,53 @@
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+runtime:
+  project_root: "/home/lab202/ybzhou/ur5-tactile-servo"
+  # Leave empty only when skill.py is started from the same Python environment
+  # that successfully runs launch_nodes.py and the inference script. Otherwise,
+  # set this to the output of `which python` in that working hardware environment.
+  python_executable: "/home/lab202/anaconda3/envs/tactile_servo/bin/python"
+  log_dir: "logs"
+  shutdown_grace_s: 10
+
+nodes:
+  script: "launch_nodes.py"
+  host: "127.0.0.1"
+  robot_port: 6001
+  left_tactile_port: 5100
+  right_tactile_port: 5101
+  probe_timeout_ms: 2000
+  startup_timeout_s: 60
+  arguments:
+    - "--robot"
+    - "ur"
+    - "--camera-width"
+    - "424"
+    - "--camera-height"
+    - "240"
+    - "--camera-fps"
+    - "15"
+    - "--tactile-source"
+    - "xense"
+    - "--xense-left-serial"
+    - "OG001783"
+    - "--xense-right-serial"
+    - "OG001782"
+
+inference:
+  # Execute the complete servo controller vendored in this RoboSkill.
+  script_base: "skill"
+  script: "tactile_servo_controller.py"
+  mode: "full-cycle"
+  # Empty means use the inference script's current default checkpoint.
+  checkpoint: ""
+  operation_timeout_s: 900
+  success_text: "Tactile-servo screw sequence completed."
+  arguments: []
+
+task:
+  # Restrict the LLM-facing skill to the physical setup calibrated by the
+  # underlying inference script.
+  allowed_objects: ["nut", "螺母"]
+  allowed_targets: ["bolt", "螺栓"]

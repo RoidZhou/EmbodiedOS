@@ -176,16 +176,16 @@ RoboOS/deploy/templates/tool_chat_template_hermes.jinja
 Run the following command to start the model service:
 
 ```bash
-vllm serve RoboBrain2.0-7B \
-    --gpu-memory-utilization=0.9 \
-    --max-model-len=10000 \
-    --max-num-seqs=256 \
-    --port=4567 \
-    --trust-remote-code \
-    --enable-chunked-prefill \
-    --enable-auto-tool-choice \
-    --tool-call-parser hermes \
-    --chat-template RoboOS/deploy/templates/tool_chat_template_hermes.jinja 
+vllm serve /home/lab202/ybzhou/RoboOS/RoboBrain2.0-7B \
+     --gpu-memory-utilization=0.9 \
+     --max-model-len=10000 \
+     --max-num-seqs=256 \
+     --port=4567 \
+     --trust-remote-code \
+     --enable-chunked-prefill \
+     --enable-auto-tool-choice \
+     --tool-call-parser hermes \
+     --chat-template /home/lab202/ybzhou/RoboOS/deploy/templates/tool_chat_template_hermes.jinja
 ```
 
 ### ⚙️ 6. Master & Slaver Configuration

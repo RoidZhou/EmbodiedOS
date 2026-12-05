@@ -1,0 +1,122 @@
+Terminal log: /home/lab202/ybzhou/ur5-tactile-servo/tactile_policy/logs/screw_20261204_110625_906521_51749.log
+Started: 2026-12-04T11:06:25+08:00
+Command: /home/lab202/anaconda3/envs/tactile_servo/bin/python3.10 /home/lab202/ybzhou/RoboOS/RoboSkill/universal_robots/UR5-tactile/tactile_servo_controller.py --execute --yes --mode full-cycle
+Loaded native_depth_cnn epoch=168 target_key=observation.fingertip_center_pose_relative_to_nut device=cuda
+Current TCP [m,rotvec]: [-6.050300e-02 -5.499110e-01  2.199230e-01 -1.640000e-04  3.141592e+00
+ -3.900000e-05]
+Current tactile prediction [mm,deg]: [-0.231 -5.443  1.395 -3.229  0.107 -0.072] peaks= (0.003439608495682478, 0.0014127688482403755)
+Waiting 2.5s for the open gripper to settle before re-taring the modbus-serial wrench...
+[grasp balance] left=0.0024 N right=6.2050 N diff=6.2026 N filtered_diff=6.2026 N tcp_x_mm=+0.0144 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0016 N right=6.4726 N diff=6.4710 N filtered_diff=6.4710 N tcp_x_mm=-0.0000 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0015 N right=6.3410 N diff=6.3395 N filtered_diff=6.3395 N tcp_x_mm=+0.0149 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0020 N right=6.3190 N diff=6.3170 N filtered_diff=6.3170 N tcp_x_mm=+0.0199 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0017 N right=6.1932 N diff=6.1915 N filtered_diff=6.1915 N tcp_x_mm=+0.0389 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=6.3471 N diff=6.3457 N filtered_diff=6.3457 N tcp_x_mm=+0.0065 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0039 N right=6.1418 N diff=6.1379 N filtered_diff=6.1379 N tcp_x_mm=+0.0500 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0023 N right=6.1146 N diff=6.1123 N filtered_diff=6.1123 N tcp_x_mm=+0.0450 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0026 N right=6.1267 N diff=6.1241 N filtered_diff=6.1241 N tcp_x_mm=+0.0316 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0031 N right=6.1060 N diff=6.1029 N filtered_diff=6.1029 N tcp_x_mm=+0.0227 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0052 N right=6.1503 N diff=6.1451 N filtered_diff=6.1451 N tcp_x_mm=+0.0385 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0018 N right=5.9866 N diff=5.9848 N filtered_diff=5.9848 N tcp_x_mm=+0.0406 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0013 N right=6.0151 N diff=6.0138 N filtered_diff=6.0138 N tcp_x_mm=+0.0349 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0027 N right=5.8385 N diff=5.8358 N filtered_diff=5.8358 N tcp_x_mm=+0.0441 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0025 N right=5.7554 N diff=5.7529 N filtered_diff=5.7529 N tcp_x_mm=+0.0293 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0030 N right=5.8810 N diff=5.8779 N filtered_diff=5.8779 N tcp_x_mm=+0.0148 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0099 N right=5.9496 N diff=5.9397 N filtered_diff=5.9397 N tcp_x_mm=+0.0573 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0020 N right=5.8234 N diff=5.8214 N filtered_diff=5.8214 N tcp_x_mm=+0.0360 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=5.7506 N diff=5.7492 N filtered_diff=5.7492 N tcp_x_mm=+0.0167 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0020 N right=5.7544 N diff=5.7525 N filtered_diff=5.7525 N tcp_x_mm=+0.0374 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0018 N right=5.6798 N diff=5.6780 N filtered_diff=5.6780 N tcp_x_mm=+0.0461 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0024 N right=5.6976 N diff=5.6953 N filtered_diff=5.6953 N tcp_x_mm=+0.0380 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0041 N right=5.7451 N diff=5.7409 N filtered_diff=5.7409 N tcp_x_mm=+0.0257 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0016 N right=5.6052 N diff=5.6036 N filtered_diff=5.6036 N tcp_x_mm=+0.0412 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0013 N right=5.5630 N diff=5.5617 N filtered_diff=5.5617 N tcp_x_mm=+0.0473 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0048 N right=5.6473 N diff=5.6425 N filtered_diff=5.6425 N tcp_x_mm=+0.0260 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=5.6093 N diff=5.6079 N filtered_diff=5.6079 N tcp_x_mm=+0.0183 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0028 N right=5.5168 N diff=5.5140 N filtered_diff=5.5140 N tcp_x_mm=+0.0342 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0030 N right=5.5489 N diff=5.5459 N filtered_diff=5.5459 N tcp_x_mm=+0.0445 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0039 N right=5.5851 N diff=5.5813 N filtered_diff=5.5813 N tcp_x_mm=+0.0285 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0029 N right=5.4856 N diff=5.4828 N filtered_diff=5.4828 N tcp_x_mm=+0.0183 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0031 N right=5.4530 N diff=5.4499 N filtered_diff=5.4499 N tcp_x_mm=+0.0271 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0069 N right=5.4380 N diff=5.4311 N filtered_diff=5.4311 N tcp_x_mm=+0.0312 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0022 N right=5.4608 N diff=5.4585 N filtered_diff=5.4585 N tcp_x_mm=+0.0501 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0045 N right=5.5438 N diff=5.5392 N filtered_diff=5.5392 N tcp_x_mm=+0.0030 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0020 N right=5.3600 N diff=5.3579 N filtered_diff=5.3579 N tcp_x_mm=+0.0198 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0023 N right=5.3699 N diff=5.3676 N filtered_diff=5.3676 N tcp_x_mm=+0.0369 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0051 N right=5.3478 N diff=5.3427 N filtered_diff=5.3427 N tcp_x_mm=+0.0100 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0017 N right=5.2831 N diff=5.2814 N filtered_diff=5.2814 N tcp_x_mm=+0.0499 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0040 N right=5.3841 N diff=5.3801 N filtered_diff=5.3801 N tcp_x_mm=+0.0295 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0030 N right=5.4539 N diff=5.4510 N filtered_diff=5.4510 N tcp_x_mm=+0.0312 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0025 N right=5.2581 N diff=5.2557 N filtered_diff=5.2557 N tcp_x_mm=+0.0150 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=5.3810 N diff=5.3796 N filtered_diff=5.3796 N tcp_x_mm=+0.0324 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0020 N right=5.2454 N diff=5.2434 N filtered_diff=5.2434 N tcp_x_mm=+0.0208 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0020 N right=5.2046 N diff=5.2026 N filtered_diff=5.2026 N tcp_x_mm=+0.0271 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=5.1706 N diff=5.1693 N filtered_diff=5.1693 N tcp_x_mm=+0.0298 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=5.2537 N diff=5.2523 N filtered_diff=5.2523 N tcp_x_mm=+0.0334 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0018 N right=5.2600 N diff=5.2582 N filtered_diff=5.2582 N tcp_x_mm=+0.0474 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0024 N right=5.2018 N diff=5.1994 N filtered_diff=5.1994 N tcp_x_mm=+0.0307 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=5.1651 N diff=5.1637 N filtered_diff=5.1637 N tcp_x_mm=+0.0107 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0046 N right=5.1426 N diff=5.1380 N filtered_diff=5.1380 N tcp_x_mm=+0.0172 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0044 N right=5.0498 N diff=5.0454 N filtered_diff=5.0454 N tcp_x_mm=+0.0599 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0055 N right=5.0098 N diff=5.0043 N filtered_diff=5.0043 N tcp_x_mm=+0.0406 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=5.0576 N diff=5.0562 N filtered_diff=5.0562 N tcp_x_mm=+0.0580 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0017 N right=5.1491 N diff=5.1473 N filtered_diff=5.1473 N tcp_x_mm=+0.0467 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0018 N right=5.0447 N diff=5.0429 N filtered_diff=5.0429 N tcp_x_mm=+0.0387 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0042 N right=4.9639 N diff=4.9597 N filtered_diff=4.9597 N tcp_x_mm=+0.0421 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0019 N right=5.0427 N diff=5.0407 N filtered_diff=5.0407 N tcp_x_mm=+0.0432 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0019 N right=5.0090 N diff=5.0070 N filtered_diff=5.0070 N tcp_x_mm=+0.0359 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0022 N right=4.9851 N diff=4.9829 N filtered_diff=4.9829 N tcp_x_mm=+0.0233 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0023 N right=5.0509 N diff=5.0485 N filtered_diff=5.0485 N tcp_x_mm=+0.0346 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0027 N right=5.0980 N diff=5.0953 N filtered_diff=5.0953 N tcp_x_mm=+0.0259 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0050 N right=4.9476 N diff=4.9426 N filtered_diff=4.9426 N tcp_x_mm=+0.0273 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0013 N right=4.9763 N diff=4.9750 N filtered_diff=4.9750 N tcp_x_mm=+0.0275 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=5.0005 N diff=4.9991 N filtered_diff=4.9991 N tcp_x_mm=+0.0411 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0033 N right=4.9516 N diff=4.9483 N filtered_diff=4.9483 N tcp_x_mm=+0.0377 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0021 N right=4.9915 N diff=4.9894 N filtered_diff=4.9894 N tcp_x_mm=+0.0437 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0018 N right=4.9986 N diff=4.9968 N filtered_diff=4.9968 N tcp_x_mm=+0.0368 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0027 N right=5.0512 N diff=5.0485 N filtered_diff=5.0485 N tcp_x_mm=+0.0580 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0013 N right=4.9955 N diff=4.9942 N filtered_diff=4.9942 N tcp_x_mm=+0.0166 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0022 N right=4.8188 N diff=4.8166 N filtered_diff=4.8166 N tcp_x_mm=+0.0392 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0057 N right=4.8964 N diff=4.8907 N filtered_diff=4.8907 N tcp_x_mm=+0.0558 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0020 N right=4.8360 N diff=4.8339 N filtered_diff=4.8339 N tcp_x_mm=+0.0266 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0057 N right=4.9128 N diff=4.9071 N filtered_diff=4.9071 N tcp_x_mm=+0.0193 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0023 N right=4.9559 N diff=4.9536 N filtered_diff=4.9536 N tcp_x_mm=+0.0309 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0016 N right=4.8645 N diff=4.8629 N filtered_diff=4.8629 N tcp_x_mm=+0.0288 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0037 N right=4.8699 N diff=4.8662 N filtered_diff=4.8662 N tcp_x_mm=+0.0473 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0019 N right=4.7718 N diff=4.7699 N filtered_diff=4.7699 N tcp_x_mm=+0.0469 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0018 N right=4.8522 N diff=4.8504 N filtered_diff=4.8504 N tcp_x_mm=+0.0362 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0014 N right=4.9583 N diff=4.9569 N filtered_diff=4.9569 N tcp_x_mm=+0.0331 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0026 N right=4.8931 N diff=4.8906 N filtered_diff=4.8906 N tcp_x_mm=+0.0428 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0069 N right=4.8140 N diff=4.8071 N filtered_diff=4.8071 N tcp_x_mm=+0.0264 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0013 N right=4.7715 N diff=4.7702 N filtered_diff=4.7702 N tcp_x_mm=+0.0279 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0046 N right=4.8533 N diff=4.8487 N filtered_diff=4.8487 N tcp_x_mm=+0.0247 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0022 N right=4.6637 N diff=4.6615 N filtered_diff=4.6615 N tcp_x_mm=+0.0227 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0023 N right=4.8525 N diff=4.8503 N filtered_diff=4.8503 N tcp_x_mm=+0.0370 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0075 N right=4.7540 N diff=4.7464 N filtered_diff=4.7464 N tcp_x_mm=+0.0232 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0018 N right=4.8235 N diff=4.8217 N filtered_diff=4.8217 N tcp_x_mm=+0.0451 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0015 N right=4.7873 N diff=4.7858 N filtered_diff=4.7858 N tcp_x_mm=+0.0370 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0109 N right=4.8138 N diff=4.8029 N filtered_diff=4.8029 N tcp_x_mm=+0.0566 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0016 N right=4.7657 N diff=4.7641 N filtered_diff=4.7641 N tcp_x_mm=+0.0297 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0018 N right=4.6768 N diff=4.6750 N filtered_diff=4.6750 N tcp_x_mm=+0.0601 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0031 N right=4.7169 N diff=4.7138 N filtered_diff=4.7138 N tcp_x_mm=+0.0257 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0034 N right=4.8345 N diff=4.8311 N filtered_diff=4.8311 N tcp_x_mm=+0.0482 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0048 N right=4.8341 N diff=4.8294 N filtered_diff=4.8294 N tcp_x_mm=+0.0298 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0016 N right=4.6676 N diff=4.6660 N filtered_diff=4.6660 N tcp_x_mm=+0.0226 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0041 N right=4.9426 N diff=4.9384 N filtered_diff=4.9384 N tcp_x_mm=+0.0428 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0017 N right=4.8004 N diff=4.7988 N filtered_diff=4.7988 N tcp_x_mm=+0.0618 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0038 N right=4.7829 N diff=4.7791 N filtered_diff=4.7791 N tcp_x_mm=+0.0507 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0032 N right=4.7499 N diff=4.7467 N filtered_diff=4.7467 N tcp_x_mm=+0.0328 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+[grasp balance] left=0.0019 N right=4.8115 N diff=4.8096 N filtered_diff=4.8096 N tcp_x_mm=+0.0558 target_x_mm=-0.0000 travel_mm=0.0000 bilateral=False fresh=True enabled=True balanced=False
+SAFETY STOP: Timed out balancing grasp within 1 N (20 s). No further motion commands will be sent.
+Traceback (most recent call last):
+  File "/home/lab202/ybzhou/RoboOS/RoboSkill/universal_robots/UR5-tactile/tactile_servo_controller.py", line 2993, in <module>
+    run_with_terminal_log()
+  File "/home/lab202/ybzhou/RoboOS/RoboSkill/universal_robots/UR5-tactile/tactile_servo_controller.py", line 2977, in run_with_terminal_log
+    main()
+  File "/home/lab202/ybzhou/RoboOS/RoboSkill/universal_robots/UR5-tactile/tactile_servo_controller.py", line 2900, in main
+    contact_p, contact_R, initial_offset, descent_state = full_cycle_grasp(
+  File "/home/lab202/ybzhou/RoboOS/RoboSkill/universal_robots/UR5-tactile/tactile_servo_controller.py", line 1844, in full_cycle_grasp
+    settle_grasp_force_balance(args, robot, tactile, force_reader)
+  File "/home/lab202/ybzhou/RoboOS/RoboSkill/universal_robots/UR5-tactile/tactile_servo_controller.py", line 1797, in settle_grasp_force_balance
+    raise SafetyStop("Timed out balancing grasp within 1 N (20 s)")
+__main__.SafetyStop: Timed out balancing grasp within 1 N (20 s)

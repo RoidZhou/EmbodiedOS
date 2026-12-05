@@ -1,0 +1,24 @@
+in ur robot
+in ur robot
+in ur robot
+in ur robot
+connect: Interrupted system call
+Traceback (most recent call last):
+  File "/home/lab202/ybzhou/ur5-tactile-servo/gello/robots/ur.py", line 28, in __init__
+    self.robot = rtde_control.RTDEControlInterface(robot_ip)
+RuntimeError: Error: Could not connect to: 192.168.1.102 at 30004, verify the IP
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/lab202/ybzhou/ur5-tactile-servo/launch_nodes.py", line 221, in <module>
+    main(tyro.cli(Args))
+  File "/home/lab202/ybzhou/ur5-tactile-servo/launch_nodes.py", line 217, in main
+    launch_robot_server(args)
+  File "/home/lab202/ybzhou/ur5-tactile-servo/launch_nodes.py", line 68, in launch_robot_server
+    robot = make_robot(args)
+  File "/home/lab202/ybzhou/ur5-tactile-servo/launch_nodes.py", line 61, in make_robot
+    return URRobot(robot_ip=args.robot_ip, no_gripper=False)
+  File "/home/lab202/ybzhou/ur5-tactile-servo/gello/robots/ur.py", line 28, in __init__
+    self.robot = rtde_control.RTDEControlInterface(robot_ip)
+KeyboardInterrupt
